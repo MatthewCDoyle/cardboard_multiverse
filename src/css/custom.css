@@ -26,6 +26,15 @@
   --cm-header-footer-bg: #f9f1e9;
   --cm-header-footer-text: #191919;
 
+  /* eBay Storefront Palette */
+  --cm-ebay-dark: #181818;
+  --cm-ebay-dark-secondary: #363933;
+  --cm-ebay-dark-tertiary: #343531;
+  --cm-ebay-gray: #848484;
+  --cm-ebay-purple: #8b71a2;
+  --cm-ebay-tan: #d4c5a9;
+  --cm-ebay-gold: #c9a961;
+
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
@@ -48,6 +57,15 @@
   --cm-header-footer-bg: #1f2328;
   --cm-header-footer-text: #f2f2f2;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+
+  /* eBay Storefront Palette (Dark Mode) */
+  --cm-ebay-dark: #e8e8e8;
+  --cm-ebay-dark-secondary: #c9c9cc;
+  --cm-ebay-dark-tertiary: #cecece;
+  --cm-ebay-gray: #7b7b7b;
+  --cm-ebay-purple: #a89bb4;
+  --cm-ebay-tan: #2b2415;
+  --cm-ebay-gold: #3d3221;
 }
 
 body {

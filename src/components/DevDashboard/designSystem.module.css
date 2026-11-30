@@ -1,0 +1,124 @@
+.designSystem {
+  display: block;
+}
+
+.lead {
+  color: var(--cm-text-muted);
+  margin-bottom: 2rem;
+}
+
+.section {
+  margin-bottom: 2.5rem;
+}
+
+.section h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.4rem;
+}
+
+.intro {
+  color: var(--cm-text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.muted {
+  color: var(--cm-text-muted);
+}
+
+.swatchGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.swatch {
+  background: var(--cm-surface);
+  border: 1px solid var(--cm-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.swatchColor {
+  height: 56px;
+  border-bottom: 1px solid var(--cm-border);
+}
+
+.swatchBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  font-size: 0.85rem;
+  padding: 0.75rem 1rem;
+}
+
+.chipGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.chipCard {
+  background: var(--cm-surface);
+  border: 1px solid var(--cm-border);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+  padding: 1rem;
+}
+
+.chipCard strong {
+  color: var(--cm-brand-primary);
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.25rem;
+}
+
+.tableWrap {
+  background: var(--cm-surface);
+  border: 1px solid var(--cm-border);
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+.table {
+  border-collapse: collapse;
+  display: table;
+  font-size: 0.85rem;
+  margin: 0;
+  width: 100%;
+}
+
+.table th,
+.table td {
+  border: none;
+  border-bottom: 1px solid var(--cm-border);
+  padding: 0.6rem 0.9rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.table th {
+  background: var(--cm-surface-soft);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.calloutRow {
+  margin-bottom: 0.5rem;
+}
+
+.rules {
+  line-height: 1.7;
+  margin: 0;
+}

@@ -41,6 +41,31 @@ const docs = files.map((file) => {
 
 const requiredFields = dashboardConfig.fields.filter((field) => field.required);
 
+// Docusaurus resolves a relative slug against the doc's folder (docs/articles).
+const toPermalink = (slug, file) => {
+  const value = String(slug || file.replace(/\.mdx?$/, '')).trim();
+  return value.startsWith('/') ? value : `/articles/${value}`;
+};
+
+const articles = docs
+  .map(({ file, frontMatter }) => ({
+    file,
+    title: frontMatter.title || file,
+    permalink: toPermalink(frontMatter.slug, file),
+    contentType: frontMatter.contentType || '',
+    status: frontMatter.status || '',
+    catalogId: frontMatter.catalog_id || '',
+    catalogStatus: frontMatter.catalog_status || '',
+    pillar: frontMatter.pillar || '',
+    persona: frontMatter.persona?.primary || '',
+    cta: frontMatter.cta?.product || '',
+    updatedAt: frontMatter.updatedAt ? String(frontMatter.updatedAt).slice(0, 10) : '',
+    missingRequired: requiredFields
+      .filter((field) => !isPresent(frontMatter[field.key], field.isArray))
+      .map((field) => field.label),
+  }))
+  .sort((a, b) => a.title.localeCompare(b.title));
+
 const fields = dashboardConfig.fields.map((field) => {
   const presentFiles = new Set();
   const valueCounts = new Map();
@@ -81,6 +106,7 @@ const report = {
     requiredFields.every((field) => isPresent(frontMatter[field.key], field.isArray)),
   ).length,
   fields,
+  articles,
 };
 
 fs.mkdirSync(path.dirname(OUT_FILE), { recursive: true });
