@@ -1,0 +1,3550 @@
+{
+  "generatedAt": "2026-11-30T02:09:08.930Z",
+  "summary": {
+    "totalArticles": 47,
+    "averageScore": 0,
+    "gradeDistribution": {
+      "D": 47
+    },
+    "articlesNeedingWork": 5,
+    "averageGrade": "B"
+  },
+  "articles": [
+    {
+      "file": "01-5-minute-card-evaluation.mdx",
+      "title": "The 5 Minute Card Condition Evaluation",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "01-reselling-masterclass-2026.mdx",
+      "title": "The Cardboard Selling Masterclass",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "02-2x-rule-grading-roi.mdx",
+      "title": "The 2X Grading ROI Strategy",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "02-the-tim-duncan-discount.mdx",
+      "title": "The Duncan Discount is Over",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "03-1986-fleer-bible.mdx",
+      "title": "The 1986 Fleer Bible: Every Card Ranked by Condition Difficulty and Cultural Weight",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "03-pop-report-guide.mdx",
+      "title": "What are Population Reports and Why Do They Matter?",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "05-ebay-seo-sports-cards.mdx",
+      "title": "eBay SEO Considerations",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "05-fanatics-2026-licensing-shift.mdx",
+      "title": "The Impact of the Fanatics Era",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "06-artifact-arbitrage-crack-cross.mdx",
+      "title": "Crack & Resubmit – Still Worth it?",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "06-ebay-listing-template-pack.mdx",
+      "title": "Mastering the eBay Listing Template",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "06-wemby-vs-jordan-gem-rate.mdx",
+      "title": "Will Wemby Rookies do Jordan Numbers?",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "07-card-show-playbook.mdx",
+      "title": "Setting up at Your First Card Show",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "07-pop-report-tracker.mdx",
+      "title": "Pop Report Round Up",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "08-mahomes-paradox.mdx",
+      "title": "The Future Valuation of Mahomes Rookie Cards",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "08-transcendent-scorecard.mdx",
+      "title": "What Attributes Make a Transcendant Talent?",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "09-1986-topps-football-gem-rate.mdx",
+      "title": "Grading 1986 Topps Football",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "09-sourcing-boldness-framework.mdx",
+      "title": "Sourcing Sports Cards in the Modern Era",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "10-building-player-pc.mdx",
+      "title": "Strategies to Optimize your Personal Collection",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "10-modern-vs-vintage-cycles-nfl.mdx",
+      "title": "Vintage & Modern Hype Cycles",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "10-portfolio-diversification-dashboard.mdx",
+      "title": "Building a Diverse Sports Card Portfolio",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "11-manufactured-vs-real-scarcity.mdx",
+      "title": "Evaluating Scarcity in the Modern Era",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "12-caitlin-clark-exception.mdx",
+      "title": "Clarkenomics Propels College Uniform Rookies",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "14-space-frontier-nasa.mdx",
+      "title": "Space: The Next Non-Sports Frontier?",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "CardboardMultiverse_QuickStart.mdx",
+      "title": "Cardboard Multiverse — Quick Start Guide",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-acquisition-strategies.mdx",
+      "title": "Acquisition Strategies",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-appendix-card-value-comp-worksheet.mdx",
+      "title": "Appendix D: Card Value Comp Worksheet",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-appendix-grading-decision-flowchart.mdx",
+      "title": "Appendix A: Grading Decision Flowchart",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-appendix-resources-and-affiliates.mdx",
+      "title": "Appendix E: Resources & Affiliates",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-beware-of-rogue-tactics.mdx",
+      "title": "Beware of Rogue Tactics",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-box-tier-guide.mdx",
+      "title": "Box Tier Guide",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-card-shows.mdx",
+      "title": "Card Shows",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-cardboard-timeline.mdx",
+      "title": "The Cardboard Timeline",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-defining-your-collection-focus.mdx",
+      "title": "Defining Your Collection Focus",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-ebay-selling-tactics.mdx",
+      "title": "eBay Selling Tactics — Deep Dive",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-factors-that-influence-card-value.mdx",
+      "title": "Factors That Influence Card Value",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-grading-services.mdx",
+      "title": "Grading Services",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-group-breaks-critical-assessment.mdx",
+      "title": "Group Breaks — A Critical Assessment",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-how-to-build-a-championship-card-collection-on-a-budget.mdx",
+      "title": "How to Build a Championship Card Collection on a Budget",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-inventory-management.mdx",
+      "title": "Inventory Management",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-major-card-companies.mdx",
+      "title": "Major Card Companies Through the Years",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-modern-era-what-changed.mdx",
+      "title": "The Modern Era: What Changed and Why",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-print-types-and-parallels.mdx",
+      "title": "Print Types & Parallels",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-retail-formats-explained.mdx",
+      "title": "Retail Formats Explained",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-selling-platforms.mdx",
+      "title": "Selling Platforms",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-shipping-cards.mdx",
+      "title": "Shipping Cards",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-suggested-supplies.mdx",
+      "title": "Suggested Supplies",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-the-future-of-the-hobby.mdx",
+      "title": "The Future of the Hobby",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    }
+  ],
+  "topPerformers": [
+    {
+      "file": "01-5-minute-card-evaluation.mdx",
+      "title": "The 5 Minute Card Condition Evaluation",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "01-reselling-masterclass-2026.mdx",
+      "title": "The Cardboard Selling Masterclass",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "02-2x-rule-grading-roi.mdx",
+      "title": "The 2X Grading ROI Strategy",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "02-the-tim-duncan-discount.mdx",
+      "title": "The Duncan Discount is Over",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "03-1986-fleer-bible.mdx",
+      "title": "The 1986 Fleer Bible: Every Card Ranked by Condition Difficulty and Cultural Weight",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    }
+  ],
+  "needsWork": [
+    {
+      "file": "01-5-minute-card-evaluation.mdx",
+      "title": "The 5 Minute Card Condition Evaluation",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "01-reselling-masterclass-2026.mdx",
+      "title": "The Cardboard Selling Masterclass",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "02-2x-rule-grading-roi.mdx",
+      "title": "The 2X Grading ROI Strategy",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "02-the-tim-duncan-discount.mdx",
+      "title": "The Duncan Discount is Over",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    },
+    {
+      "file": "03-1986-fleer-bible.mdx",
+      "title": "The 1986 Fleer Bible: Every Card Ranked by Condition Difficulty and Cultural Weight",
+      "aeoHealth": {
+        "score": 0,
+        "total": 9,
+        "percent": 0,
+        "grade": "D",
+        "checks": {
+          "authorExpertise": {
+            "name": "Author Expertise Documented",
+            "value": "No",
+            "message": "Missing author info or expertise"
+          },
+          "credentials": {
+            "name": "Credentials or Certifications",
+            "value": 0,
+            "passed": false,
+            "message": "No credentials listed"
+          },
+          "primarySources": {
+            "name": "Primary Sources Cited",
+            "value": 0,
+            "passed": false,
+            "message": "No primary sources documented"
+          },
+          "dataDocumentation": {
+            "name": "Research/Data Documentation",
+            "value": "No",
+            "message": "Missing methodology documentation"
+          },
+          "originalResearch": {
+            "name": "Original Research/Analysis",
+            "value": "No",
+            "message": "Compilation or curation only"
+          },
+          "topicalAuthority": {
+            "name": "Topical Authority (Hub + Cluster)",
+            "value": 0,
+            "passed": false,
+            "message": "Not part of topical cluster"
+          },
+          "structuredData": {
+            "name": "Structured Data (Schema/JSON-LD)",
+            "value": "No",
+            "message": "No structured data markup"
+          },
+          "agentQueries": {
+            "name": "Common AI Agent Queries Addressed",
+            "value": 0,
+            "passed": false,
+            "message": "No agent queries documented"
+          },
+          "verifiability": {
+            "name": "Confidence/Verifiability Levels",
+            "value": "Not specified",
+            "message": "No verifiability markers"
+          }
+        }
+      }
+    }
+  ],
+  "commonIssues": {
+    "authorExpertise": 47,
+    "credentials": 47,
+    "primarySources": 47,
+    "dataDocumentation": 47,
+    "originalResearch": 47,
+    "topicalAuthority": 47,
+    "structuredData": 47,
+    "agentQueries": 47,
+    "verifiability": 47
+  },
+  "recommendations": [
+    {
+      "issue": "primarySources",
+      "impact": "Very High",
+      "countAffected": 47,
+      "fixValue": 20,
+      "action": "Document and cite primary data sources"
+    },
+    {
+      "issue": "topicalAuthority",
+      "impact": "High",
+      "countAffected": 47,
+      "fixValue": 20,
+      "action": "Create topical hub pages and link clusters"
+    },
+    {
+      "issue": "dataDocumentation",
+      "impact": "Very High",
+      "countAffected": 47,
+      "fixValue": 18,
+      "action": "Explain research methodology and datasets"
+    },
+    {
+      "issue": "authorExpertise",
+      "impact": "High",
+      "countAffected": 47,
+      "fixValue": 15,
+      "action": "Add author expertise signals to frontmatter"
+    },
+    {
+      "issue": "agentQueries",
+      "impact": "High",
+      "countAffected": 47,
+      "fixValue": 15,
+      "action": "Document and answer common agent queries"
+    },
+    {
+      "issue": "structuredData",
+      "impact": "Medium",
+      "countAffected": 47,
+      "fixValue": 10,
+      "action": "Add schema markup/JSON-LD to articles"
+    }
+  ]
+}
