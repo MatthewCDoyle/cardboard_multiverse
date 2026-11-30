@@ -1,0 +1,4186 @@
+{
+  "generatedAt": "2026-11-30T01:36:15.845Z",
+  "summary": {
+    "totalArticles": 47,
+    "averageScore": 61,
+    "gradeDistribution": {
+      "C": 22,
+      "D": 15,
+      "B": 10
+    },
+    "articlesNeedingWork": 5
+  },
+  "articles": [
+    {
+      "file": "10-portfolio-diversification-dashboard.mdx",
+      "title": "Building a Diverse Sports Card Portfolio",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 59,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": true,
+            "message": "59 chars (optimal)"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 154,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": true,
+            "message": "154 chars (optimal)"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card portfolio diversification spreadsheet",
+            "passed": true,
+            "message": "\"sports card portfolio diversification spreadsheet\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "course",
+            "passed": true,
+            "message": "course"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 229,
+            "optimal": 90,
+            "passed": false,
+            "message": "229 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-acquisition-strategies.mdx",
+      "title": "Acquisition Strategies",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 152,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": true,
+            "message": "152 chars (optimal)"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card buying strategies",
+            "passed": true,
+            "message": "\"sports card buying strategies\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-appendix-card-value-comp-worksheet.mdx",
+      "title": "Appendix D: Card Value Comp Worksheet",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 159,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": true,
+            "message": "159 chars (optimal)"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card value comp worksheet",
+            "passed": true,
+            "message": "\"sports card value comp worksheet\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "reference",
+            "passed": true,
+            "message": "reference"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-appendix-resources-and-affiliates.mdx",
+      "title": "Appendix E: Resources & Affiliates",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 157,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": true,
+            "message": "157 chars (optimal)"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card resources and tools",
+            "passed": true,
+            "message": "\"sports card resources and tools\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "reference",
+            "passed": true,
+            "message": "reference"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-box-tier-guide.mdx",
+      "title": "Box Tier Guide",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 154,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": true,
+            "message": "154 chars (optimal)"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card box tier guide",
+            "passed": true,
+            "message": "\"sports card box tier guide\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "reference",
+            "passed": true,
+            "message": "reference"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-card-shows.mdx",
+      "title": "Card Shows",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 59,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": true,
+            "message": "59 chars (optimal)"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 156,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": true,
+            "message": "156 chars (optimal)"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card shows buying selling guide",
+            "passed": true,
+            "message": "\"sports card shows buying selling guide\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Opportunist",
+            "passed": true,
+            "message": "Opportunist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-factors-that-influence-card-value.mdx",
+      "title": "Factors That Influence Card Value",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 60,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": true,
+            "message": "60 chars (optimal)"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "what makes sports cards valuable",
+            "passed": true,
+            "message": "\"what makes sports cards valuable\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-how-to-build-a-championship-card-collection-on-a-budget.mdx",
+      "title": "How to Build a Championship Card Collection on a Budget",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 55,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": true,
+            "message": "55 chars (optimal)"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "build sports card collection on a budget",
+            "passed": true,
+            "message": "\"build sports card collection on a budget\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "guide",
+            "passed": true,
+            "message": "guide"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 1030,
+            "optimal": 90,
+            "passed": false,
+            "message": "1030 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-inventory-management.mdx",
+      "title": "Inventory Management",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 156,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": true,
+            "message": "156 chars (optimal)"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card inventory management system",
+            "passed": true,
+            "message": "\"sports card inventory management system\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Opportunist",
+            "passed": true,
+            "message": "Opportunist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-major-card-companies.mdx",
+      "title": "Major Card Companies Through the Years",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 59,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": true,
+            "message": "59 chars (optimal)"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card company history manufacturers",
+            "passed": true,
+            "message": "\"sports card company history manufacturers\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Historian",
+            "passed": true,
+            "message": "Historian"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "reference",
+            "passed": true,
+            "message": "reference"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "01-5-minute-card-evaluation.mdx",
+      "title": "The 5 Minute Card Condition Evaluation",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 59,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": true,
+            "message": "59 chars (optimal)"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "how to evaluate sports cards quickly",
+            "passed": true,
+            "message": "\"how to evaluate sports cards quickly\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 236,
+            "optimal": 90,
+            "passed": false,
+            "message": "236 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "02-2x-rule-grading-roi.mdx",
+      "title": "The 2X Grading ROI Strategy",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 59,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": true,
+            "message": "59 chars (optimal)"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "PSA grading ROI calculator sports cards",
+            "passed": true,
+            "message": "\"PSA grading ROI calculator sports cards\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 236,
+            "optimal": 90,
+            "passed": false,
+            "message": "236 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "02-the-tim-duncan-discount.mdx",
+      "title": "The Duncan Discount is Over",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 57,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": true,
+            "message": "57 chars (optimal)"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "Tim Duncan rookie card value",
+            "passed": true,
+            "message": "\"Tim Duncan rookie card value\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Historian",
+            "passed": true,
+            "message": "Historian"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 243,
+            "optimal": 90,
+            "passed": false,
+            "message": "243 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "03-1986-fleer-bible.mdx",
+      "title": "The 1986 Fleer Bible: Every Card Ranked by Condition Difficulty and Cultural Weight",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 55,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": true,
+            "message": "55 chars (optimal)"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "1986 Fleer Basketball complete set guide",
+            "passed": true,
+            "message": "\"1986 Fleer Basketball complete set guide\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Historian",
+            "passed": true,
+            "message": "Historian"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 243,
+            "optimal": 90,
+            "passed": false,
+            "message": "243 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "06-artifact-arbitrage-crack-cross.mdx",
+      "title": "Crack & Resubmit – Still Worth it?",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 59,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": true,
+            "message": "59 chars (optimal)"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "crack and cross BGS to PSA sports cards",
+            "passed": true,
+            "message": "\"crack and cross BGS to PSA sports cards\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Opportunist",
+            "passed": true,
+            "message": "Opportunist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 236,
+            "optimal": 90,
+            "passed": false,
+            "message": "236 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "06-ebay-listing-template-pack.mdx",
+      "title": "Mastering the eBay Listing Template",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 60,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": true,
+            "message": "60 chars (optimal)"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "eBay sports card listing templates",
+            "passed": true,
+            "message": "\"eBay sports card listing templates\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Opportunist",
+            "passed": true,
+            "message": "Opportunist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "course",
+            "passed": true,
+            "message": "course"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 229,
+            "optimal": 90,
+            "passed": false,
+            "message": "229 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "07-pop-report-tracker.mdx",
+      "title": "Pop Report Round Up",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 58,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": true,
+            "message": "58 chars (optimal)"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "PSA population report tracker spreadsheet",
+            "passed": true,
+            "message": "\"PSA population report tracker spreadsheet\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "course",
+            "passed": true,
+            "message": "course"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 229,
+            "optimal": 90,
+            "passed": false,
+            "message": "229 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "CardboardMultiverse_QuickStart.mdx",
+      "title": "Cardboard Multiverse — Quick Start Guide",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "Cardboard Multiverse spreadsheet quick start guide",
+            "passed": true,
+            "message": "\"Cardboard Multiverse spreadsheet quick start guide\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "guide",
+            "passed": true,
+            "message": "guide"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 274,
+            "optimal": 90,
+            "passed": false,
+            "message": "274 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-appendix-grading-decision-flowchart.mdx",
+      "title": "Appendix A: Grading Decision Flowchart",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 57,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": true,
+            "message": "57 chars (optimal)"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "should I get my card graded flowchart",
+            "passed": true,
+            "message": "\"should I get my card graded flowchart\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-beware-of-rogue-tactics.mdx",
+      "title": "Beware of Rogue Tactics",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card scams to avoid",
+            "passed": true,
+            "message": "\"sports card scams to avoid\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "guide",
+            "passed": true,
+            "message": "guide"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-cardboard-timeline.mdx",
+      "title": "The Cardboard Timeline",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "history of sports card collecting",
+            "passed": true,
+            "message": "\"history of sports card collecting\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Historian",
+            "passed": true,
+            "message": "Historian"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-defining-your-collection-focus.mdx",
+      "title": "Defining Your Collection Focus",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "how to define your card collection focus",
+            "passed": true,
+            "message": "\"how to define your card collection focus\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Completist",
+            "passed": true,
+            "message": "Completist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "guide",
+            "passed": true,
+            "message": "guide"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-ebay-selling-tactics.mdx",
+      "title": "eBay Selling Tactics — Deep Dive",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "eBay sports card selling tips",
+            "passed": true,
+            "message": "\"eBay sports card selling tips\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Opportunist",
+            "passed": true,
+            "message": "Opportunist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-grading-services.mdx",
+      "title": "Grading Services",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "PSA vs BGS vs SGC sports card grading comparison",
+            "passed": true,
+            "message": "\"PSA vs BGS vs SGC sports card grading comparison\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "reference",
+            "passed": true,
+            "message": "reference"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-group-breaks-critical-assessment.mdx",
+      "title": "Group Breaks — A Critical Assessment",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "are group breaks worth it sports cards",
+            "passed": true,
+            "message": "\"are group breaks worth it sports cards\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-modern-era-what-changed.mdx",
+      "title": "The Modern Era: What Changed and Why",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "modern sports card era explained",
+            "passed": true,
+            "message": "\"modern sports card era explained\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Historian",
+            "passed": true,
+            "message": "Historian"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-print-types-and-parallels.mdx",
+      "title": "Print Types & Parallels",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card parallels and print types guide",
+            "passed": true,
+            "message": "\"sports card parallels and print types guide\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "guide",
+            "passed": true,
+            "message": "guide"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-retail-formats-explained.mdx",
+      "title": "Retail Formats Explained",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card retail formats explained",
+            "passed": true,
+            "message": "\"sports card retail formats explained\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "reference",
+            "passed": true,
+            "message": "reference"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-selling-platforms.mdx",
+      "title": "Selling Platforms",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "best platform to sell sports cards",
+            "passed": true,
+            "message": "\"best platform to sell sports cards\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Opportunist",
+            "passed": true,
+            "message": "Opportunist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "reference",
+            "passed": true,
+            "message": "reference"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-shipping-cards.mdx",
+      "title": "Shipping Cards",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "how to ship sports cards safely",
+            "passed": true,
+            "message": "\"how to ship sports cards safely\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Opportunist",
+            "passed": true,
+            "message": "Opportunist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-suggested-supplies.mdx",
+      "title": "Suggested Supplies",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card collecting supplies list",
+            "passed": true,
+            "message": "\"sports card collecting supplies list\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "reference",
+            "passed": true,
+            "message": "reference"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-the-future-of-the-hobby.mdx",
+      "title": "The Future of the Hobby",
+      "seoHealth": {
+        "score": 5,
+        "total": 8,
+        "percent": 63,
+        "grade": "C",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "future of sports card collecting",
+            "passed": true,
+            "message": "\"future of sports card collecting\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Historian",
+            "passed": true,
+            "message": "Historian"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "01-reselling-masterclass-2026.mdx",
+      "title": "The Cardboard Selling Masterclass",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card reselling business course 2026",
+            "passed": true,
+            "message": "\"sports card reselling business course 2026\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Historian",
+            "passed": true,
+            "message": "Historian"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "course",
+            "passed": true,
+            "message": "course"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 229,
+            "optimal": 90,
+            "passed": false,
+            "message": "229 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "03-pop-report-guide.mdx",
+      "title": "What are Population Reports and Why Do They Matter?",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "how to read PSA population report",
+            "passed": true,
+            "message": "\"how to read PSA population report\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 236,
+            "optimal": 90,
+            "passed": false,
+            "message": "236 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "05-ebay-seo-sports-cards.mdx",
+      "title": "eBay SEO Considerations",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "eBay sports card listing optimization",
+            "passed": true,
+            "message": "\"eBay sports card listing optimization\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Opportunist",
+            "passed": true,
+            "message": "Opportunist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 236,
+            "optimal": 90,
+            "passed": false,
+            "message": "236 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "05-fanatics-2026-licensing-shift.mdx",
+      "title": "The Impact of the Fanatics Era",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "Fanatics sports card license 2026",
+            "passed": true,
+            "message": "\"Fanatics sports card license 2026\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Opportunist",
+            "passed": true,
+            "message": "Opportunist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 243,
+            "optimal": 90,
+            "passed": false,
+            "message": "243 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "06-wemby-vs-jordan-gem-rate.mdx",
+      "title": "Will Wemby Rookies do Jordan Numbers?",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card gem rate explained",
+            "passed": true,
+            "message": "\"sports card gem rate explained\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 243,
+            "optimal": 90,
+            "passed": false,
+            "message": "243 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "07-card-show-playbook.mdx",
+      "title": "Setting up at Your First Card Show",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "how to set up a sports card show booth",
+            "passed": true,
+            "message": "\"how to set up a sports card show booth\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Opportunist",
+            "passed": true,
+            "message": "Opportunist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 236,
+            "optimal": 90,
+            "passed": false,
+            "message": "236 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "08-mahomes-paradox.mdx",
+      "title": "The Future Valuation of Mahomes Rookie Cards",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "Patrick Mahomes rookie card value 2026",
+            "passed": true,
+            "message": "\"Patrick Mahomes rookie card value 2026\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 243,
+            "optimal": 90,
+            "passed": false,
+            "message": "243 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "08-transcendent-scorecard.mdx",
+      "title": "What Attributes Make a Transcendant Talent?",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card prospect evaluation system",
+            "passed": true,
+            "message": "\"sports card prospect evaluation system\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Prospector",
+            "passed": true,
+            "message": "Prospector"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "course",
+            "passed": true,
+            "message": "course"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 229,
+            "optimal": 90,
+            "passed": false,
+            "message": "229 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "09-1986-topps-football-gem-rate.mdx",
+      "title": "Grading 1986 Topps Football",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "1986 Topps Football gem rate PSA 10",
+            "passed": true,
+            "message": "\"1986 Topps Football gem rate PSA 10\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Historian",
+            "passed": true,
+            "message": "Historian"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 243,
+            "optimal": 90,
+            "passed": false,
+            "message": "243 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "09-sourcing-boldness-framework.mdx",
+      "title": "Sourcing Sports Cards in the Modern Era",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "find sports cards at estate sales",
+            "passed": true,
+            "message": "\"find sports cards at estate sales\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Opportunist",
+            "passed": true,
+            "message": "Opportunist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 236,
+            "optimal": 90,
+            "passed": false,
+            "message": "236 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "10-building-player-pc.mdx",
+      "title": "Strategies to Optimize your Personal Collection",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "how to build a sports card player collection",
+            "passed": true,
+            "message": "\"how to build a sports card player collection\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Completist",
+            "passed": true,
+            "message": "Completist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 236,
+            "optimal": 90,
+            "passed": false,
+            "message": "236 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "10-modern-vs-vintage-cycles-nfl.mdx",
+      "title": "Vintage & Modern Hype Cycles",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "modern vs vintage football cards investment",
+            "passed": true,
+            "message": "\"modern vs vintage football cards investment\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 243,
+            "optimal": 90,
+            "passed": false,
+            "message": "243 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "11-manufactured-vs-real-scarcity.mdx",
+      "title": "Evaluating Scarcity in the Modern Era",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "manufactured scarcity sports cards value",
+            "passed": true,
+            "message": "\"manufactured scarcity sports cards value\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 243,
+            "optimal": 90,
+            "passed": false,
+            "message": "243 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "12-caitlin-clark-exception.mdx",
+      "title": "Clarkenomics Propels College Uniform Rookies",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "Caitlin Clark college card vs WNBA card value",
+            "passed": true,
+            "message": "\"Caitlin Clark college card vs WNBA card value\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Prospector",
+            "passed": true,
+            "message": "Prospector"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 243,
+            "optimal": 90,
+            "passed": false,
+            "message": "243 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "14-space-frontier-nasa.mdx",
+      "title": "Space: The Next Non-Sports Frontier?",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "space memorabilia collecting investment",
+            "passed": true,
+            "message": "\"space memorabilia collecting investment\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Historian",
+            "passed": true,
+            "message": "Historian"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 243,
+            "optimal": 90,
+            "passed": false,
+            "message": "243 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    }
+  ],
+  "topPerformers": [
+    {
+      "file": "10-portfolio-diversification-dashboard.mdx",
+      "title": "Building a Diverse Sports Card Portfolio",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 59,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": true,
+            "message": "59 chars (optimal)"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 154,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": true,
+            "message": "154 chars (optimal)"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card portfolio diversification spreadsheet",
+            "passed": true,
+            "message": "\"sports card portfolio diversification spreadsheet\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "course",
+            "passed": true,
+            "message": "course"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 229,
+            "optimal": 90,
+            "passed": false,
+            "message": "229 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-acquisition-strategies.mdx",
+      "title": "Acquisition Strategies",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 152,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": true,
+            "message": "152 chars (optimal)"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card buying strategies",
+            "passed": true,
+            "message": "\"sports card buying strategies\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-appendix-card-value-comp-worksheet.mdx",
+      "title": "Appendix D: Card Value Comp Worksheet",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 159,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": true,
+            "message": "159 chars (optimal)"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card value comp worksheet",
+            "passed": true,
+            "message": "\"sports card value comp worksheet\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "reference",
+            "passed": true,
+            "message": "reference"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-appendix-resources-and-affiliates.mdx",
+      "title": "Appendix E: Resources & Affiliates",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 157,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": true,
+            "message": "157 chars (optimal)"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card resources and tools",
+            "passed": true,
+            "message": "\"sports card resources and tools\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "reference",
+            "passed": true,
+            "message": "reference"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    },
+    {
+      "file": "cm-article-box-tier-guide.mdx",
+      "title": "Box Tier Guide",
+      "seoHealth": {
+        "score": 6,
+        "total": 8,
+        "percent": 75,
+        "grade": "B",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 154,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": true,
+            "message": "154 chars (optimal)"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card box tier guide",
+            "passed": true,
+            "message": "\"sports card box tier guide\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "reference",
+            "passed": true,
+            "message": "reference"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 302,
+            "optimal": 90,
+            "passed": false,
+            "message": "302 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "published",
+            "passed": true,
+            "message": "Published"
+          }
+        }
+      }
+    }
+  ],
+  "needsWork": [
+    {
+      "file": "01-reselling-masterclass-2026.mdx",
+      "title": "The Cardboard Selling Masterclass",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card reselling business course 2026",
+            "passed": true,
+            "message": "\"sports card reselling business course 2026\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Historian",
+            "passed": true,
+            "message": "Historian"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "course",
+            "passed": true,
+            "message": "course"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 229,
+            "optimal": 90,
+            "passed": false,
+            "message": "229 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "03-pop-report-guide.mdx",
+      "title": "What are Population Reports and Why Do They Matter?",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "how to read PSA population report",
+            "passed": true,
+            "message": "\"how to read PSA population report\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 236,
+            "optimal": 90,
+            "passed": false,
+            "message": "236 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "05-ebay-seo-sports-cards.mdx",
+      "title": "eBay SEO Considerations",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "eBay sports card listing optimization",
+            "passed": true,
+            "message": "\"eBay sports card listing optimization\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Opportunist",
+            "passed": true,
+            "message": "Opportunist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "howto",
+            "passed": true,
+            "message": "howto"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 236,
+            "optimal": 90,
+            "passed": false,
+            "message": "236 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "05-fanatics-2026-licensing-shift.mdx",
+      "title": "The Impact of the Fanatics Era",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "Fanatics sports card license 2026",
+            "passed": true,
+            "message": "\"Fanatics sports card license 2026\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Opportunist",
+            "passed": true,
+            "message": "Opportunist"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 243,
+            "optimal": 90,
+            "passed": false,
+            "message": "243 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    },
+    {
+      "file": "06-wemby-vs-jordan-gem-rate.mdx",
+      "title": "Will Wemby Rookies do Jordan Numbers?",
+      "seoHealth": {
+        "score": 4,
+        "total": 8,
+        "percent": 50,
+        "grade": "D",
+        "checks": {
+          "titleLength": {
+            "name": "Title Length",
+            "value": 0,
+            "optimal": [
+              30,
+              60
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "descriptionLength": {
+            "name": "Description Length",
+            "value": 0,
+            "optimal": [
+              120,
+              160
+            ],
+            "passed": false,
+            "message": "Missing"
+          },
+          "primaryKeyword": {
+            "name": "Primary Keyword",
+            "value": "sports card gem rate explained",
+            "passed": true,
+            "message": "\"sports card gem rate explained\""
+          },
+          "secondaryKeywords": {
+            "name": "Secondary Keywords",
+            "value": 4,
+            "optimal": [
+              2,
+              4
+            ],
+            "passed": true,
+            "message": "4 keywords (optimal: 2-4)"
+          },
+          "targetAudience": {
+            "name": "Target Audience",
+            "value": "Analyst",
+            "passed": true,
+            "message": "Analyst"
+          },
+          "contentType": {
+            "name": "Content Type",
+            "value": "blog",
+            "passed": true,
+            "message": "blog"
+          },
+          "contentFreshness": {
+            "name": "Content Freshness",
+            "value": 243,
+            "optimal": 90,
+            "passed": false,
+            "message": "243 days ago (needs refresh)"
+          },
+          "publishStatus": {
+            "name": "Published",
+            "value": "draft",
+            "passed": false,
+            "message": "Draft"
+          }
+        }
+      }
+    }
+  ],
+  "commonIssues": {
+    "titleLength": 34,
+    "descriptionLength": 40,
+    "contentFreshness": 47,
+    "publishStatus": 25
+  }
+}

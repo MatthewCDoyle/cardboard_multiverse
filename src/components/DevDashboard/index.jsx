@@ -22,6 +22,7 @@ import {
   CartesianGrid,
 } from 'recharts';
 import ContentDesignSystem from './ContentDesignSystem';
+import SEOOverview from './tabs/SEOOverview';
 import styles from './styles.module.css';
 
 const COLORS = [
@@ -306,6 +307,7 @@ function DashboardTab() {
 
 const TABS = [
   { id: 'dashboard', label: 'Dashboard' },
+  { id: 'seo-overview', label: 'SEO Overview' },
   { id: 'design-system', label: 'Content Design System' },
 ];
 
@@ -349,7 +351,9 @@ export default function DevDashboard() {
         ))}
       </div>
 
-      {activeTab === 'dashboard' ? <DashboardTab /> : <ContentDesignSystem />}
+      {activeTab === 'dashboard' && <DashboardTab />}
+      {activeTab === 'seo-overview' && <SEOOverview />}
+      {activeTab === 'design-system' && <ContentDesignSystem />}
     </div>
   );
 }

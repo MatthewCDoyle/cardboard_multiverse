@@ -5,8 +5,9 @@
   "scripts": {
     "api": "node server/ebay-proxy.js",
     "build-report": "node scripts/generate-build-report.mjs",
+    "seo-metrics": "node scripts/generate-seo-metrics.mjs",
     "docusaurus": "docusaurus",
-    "prestart": "npm run build-report",
+    "prestart": "npm run build-report && npm run seo-metrics",
     "start": "docusaurus start",
     "build": "docusaurus build",
     "swizzle": "docusaurus swizzle",
