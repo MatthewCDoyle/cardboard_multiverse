@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:11:24.372Z",
+  "generatedAt": "2026-12-01T02:42:51.246Z",
   "summary": {
     "totalArticles": 47,
     "averageScore": 61,
@@ -70,10 +70,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 229,
+            "value": 230,
             "optimal": 90,
             "passed": false,
-            "message": "229 days ago (needs refresh)"
+            "message": "230 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -143,10 +143,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -216,10 +216,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -289,10 +289,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -362,10 +362,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -435,10 +435,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -508,10 +508,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -581,10 +581,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 1030,
+            "value": 1031,
             "optimal": 90,
             "passed": false,
-            "message": "1030 days ago (needs refresh)"
+            "message": "1031 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -654,10 +654,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -727,10 +727,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -800,10 +800,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 236,
+            "value": 237,
             "optimal": 90,
             "passed": false,
-            "message": "236 days ago (needs refresh)"
+            "message": "237 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -873,10 +873,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 236,
+            "value": 237,
             "optimal": 90,
             "passed": false,
-            "message": "236 days ago (needs refresh)"
+            "message": "237 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -946,10 +946,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 243,
+            "value": 244,
             "optimal": 90,
             "passed": false,
-            "message": "243 days ago (needs refresh)"
+            "message": "244 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -1019,10 +1019,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 243,
+            "value": 244,
             "optimal": 90,
             "passed": false,
-            "message": "243 days ago (needs refresh)"
+            "message": "244 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -1092,10 +1092,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 236,
+            "value": 237,
             "optimal": 90,
             "passed": false,
-            "message": "236 days ago (needs refresh)"
+            "message": "237 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -1165,10 +1165,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 229,
+            "value": 230,
             "optimal": 90,
             "passed": false,
-            "message": "229 days ago (needs refresh)"
+            "message": "230 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -1238,10 +1238,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 229,
+            "value": 230,
             "optimal": 90,
             "passed": false,
-            "message": "229 days ago (needs refresh)"
+            "message": "230 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -1311,10 +1311,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 274,
+            "value": 275,
             "optimal": 90,
             "passed": false,
-            "message": "274 days ago (needs refresh)"
+            "message": "275 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -1384,10 +1384,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -1457,10 +1457,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -1530,10 +1530,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -1603,10 +1603,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -1676,10 +1676,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -1749,10 +1749,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -1822,10 +1822,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -1895,10 +1895,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -1968,10 +1968,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -2041,10 +2041,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -2114,10 +2114,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -2187,10 +2187,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -2260,10 +2260,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -2333,10 +2333,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -2406,10 +2406,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 229,
+            "value": 230,
             "optimal": 90,
             "passed": false,
-            "message": "229 days ago (needs refresh)"
+            "message": "230 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -2479,10 +2479,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 236,
+            "value": 237,
             "optimal": 90,
             "passed": false,
-            "message": "236 days ago (needs refresh)"
+            "message": "237 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -2552,10 +2552,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 236,
+            "value": 237,
             "optimal": 90,
             "passed": false,
-            "message": "236 days ago (needs refresh)"
+            "message": "237 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -2625,10 +2625,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 243,
+            "value": 244,
             "optimal": 90,
             "passed": false,
-            "message": "243 days ago (needs refresh)"
+            "message": "244 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -2698,10 +2698,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 243,
+            "value": 244,
             "optimal": 90,
             "passed": false,
-            "message": "243 days ago (needs refresh)"
+            "message": "244 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -2771,10 +2771,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 236,
+            "value": 237,
             "optimal": 90,
             "passed": false,
-            "message": "236 days ago (needs refresh)"
+            "message": "237 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -2844,10 +2844,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 243,
+            "value": 244,
             "optimal": 90,
             "passed": false,
-            "message": "243 days ago (needs refresh)"
+            "message": "244 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -2917,10 +2917,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 229,
+            "value": 230,
             "optimal": 90,
             "passed": false,
-            "message": "229 days ago (needs refresh)"
+            "message": "230 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -2990,10 +2990,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 243,
+            "value": 244,
             "optimal": 90,
             "passed": false,
-            "message": "243 days ago (needs refresh)"
+            "message": "244 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -3063,10 +3063,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 236,
+            "value": 237,
             "optimal": 90,
             "passed": false,
-            "message": "236 days ago (needs refresh)"
+            "message": "237 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -3136,10 +3136,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 236,
+            "value": 237,
             "optimal": 90,
             "passed": false,
-            "message": "236 days ago (needs refresh)"
+            "message": "237 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -3209,10 +3209,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 243,
+            "value": 244,
             "optimal": 90,
             "passed": false,
-            "message": "243 days ago (needs refresh)"
+            "message": "244 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -3282,10 +3282,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 243,
+            "value": 244,
             "optimal": 90,
             "passed": false,
-            "message": "243 days ago (needs refresh)"
+            "message": "244 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -3355,10 +3355,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 243,
+            "value": 244,
             "optimal": 90,
             "passed": false,
-            "message": "243 days ago (needs refresh)"
+            "message": "244 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -3428,10 +3428,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 243,
+            "value": 244,
             "optimal": 90,
             "passed": false,
-            "message": "243 days ago (needs refresh)"
+            "message": "244 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -3503,10 +3503,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 229,
+            "value": 230,
             "optimal": 90,
             "passed": false,
-            "message": "229 days ago (needs refresh)"
+            "message": "230 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -3576,10 +3576,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -3649,10 +3649,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -3722,10 +3722,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -3795,10 +3795,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 302,
+            "value": 303,
             "optimal": 90,
             "passed": false,
-            "message": "302 days ago (needs refresh)"
+            "message": "303 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -3870,10 +3870,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 229,
+            "value": 230,
             "optimal": 90,
             "passed": false,
-            "message": "229 days ago (needs refresh)"
+            "message": "230 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -3943,10 +3943,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 236,
+            "value": 237,
             "optimal": 90,
             "passed": false,
-            "message": "236 days ago (needs refresh)"
+            "message": "237 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -4016,10 +4016,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 236,
+            "value": 237,
             "optimal": 90,
             "passed": false,
-            "message": "236 days ago (needs refresh)"
+            "message": "237 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -4089,10 +4089,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 243,
+            "value": 244,
             "optimal": 90,
             "passed": false,
-            "message": "243 days ago (needs refresh)"
+            "message": "244 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",
@@ -4162,10 +4162,10 @@
           },
           "contentFreshness": {
             "name": "Content Freshness",
-            "value": 243,
+            "value": 244,
             "optimal": 90,
             "passed": false,
-            "message": "243 days ago (needs refresh)"
+            "message": "244 days ago (needs refresh)"
           },
           "publishStatus": {
             "name": "Published",

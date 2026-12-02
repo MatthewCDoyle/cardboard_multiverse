@@ -7,7 +7,6 @@
 
 import React, { useEffect, useState } from 'react';
 import { BarChart, Bar, PieChart, Pie, Cell, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
-import useBaseUrl from '@docusaurus/useBaseUrl';
 import styles from '../styles.module.css';
 
 const GRADE_COLORS = {
@@ -26,8 +25,7 @@ export default function AEOOverview() {
     const fetchAEOMetrics = async () => {
       try {
         setLoading(true);
-        const baseUrl = useBaseUrl('/');
-        const response = await fetch(`${baseUrl}aeo-metrics.json`);
+        const response = await fetch('/aeo-metrics.json');
         if (!response.ok) throw new Error('Failed to load AEO metrics');
         const data = await response.json();
         setReport(data);
